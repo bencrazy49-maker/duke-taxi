@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111713">
+  <meta name="description" content="Need a ride? Better call Duke. Book a ride with Duke Taxi.">
+  <title>Duke Taxi — Need a ride? Better call Duke.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#111713;--panel:#1a241e;--lime:#d6f36b;--paper:#f3f1e9;--muted:#aeb8af;--line:rgba(255,255,255,.14);--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:white;font:16px/1.55 "DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .top{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{font:700 1.6rem Oswald,sans-serif;letter-spacing:.04em}.logo b{color:var(--lime)}.tag{font-size:.72rem;text-transform:uppercase;letter-spacing:.17em;color:var(--muted)}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px;padding:55px 0 65px}.eyebrow{color:var(--lime);font-size:.72rem;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.hero h1{font:600 clamp(4.2rem,9vw,7.8rem)/.88 Oswald,sans-serif;text-transform:uppercase;margin:18px 0 20px;letter-spacing:-.03em}.hero h1 span{color:var(--lime)}.hero p{max-width:470px;color:#c4cdc5;font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;justify-content:center;align-items:center;padding:14px 21px;border-radius:999px;font-weight:800;border:1px solid transparent;cursor:pointer}.primary{background:var(--lime);color:var(--ink)}.secondary{border-color:var(--line)}.hero-photo{position:relative}.hero-photo img{width:100%;aspect-ratio:4/5;max-height:560px;object-fit:cover;object-position:center 58%;border-radius:22px}.photo-label{position:absolute;bottom:18px;left:18px;background:var(--lime);color:var(--ink);padding:9px 13px;border-radius:8px;font:600 1rem Oswald,sans-serif;text-transform:uppercase}
+    .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:23px 0}.trust strong{display:block;font:500 1.3rem Oswald;text-transform:uppercase}.trust span{font-size:.8rem;color:var(--muted)}
+    .section{padding:80px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:28px}.section h2{font:500 clamp(2.7rem,6vw,4.8rem)/.95 Oswald;text-transform:uppercase;margin:8px 0}.section-head p{max-width:420px;color:var(--muted);margin:0}.booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px;align-items:start}.side-note{background:var(--lime);color:var(--ink);border-radius:18px;padding:28px}.side-note h3{font:500 2.2rem/1 Oswald;text-transform:uppercase;margin:0 0 12px}.side-note p{margin:0 0 18px}.side-note .small{font-size:.8rem;opacity:.75}.form-card{background:var(--paper);color:var(--ink);border-radius:18px;padding:30px}.form-card h3{font:500 2rem Oswald;text-transform:uppercase;margin:0 0 18px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.field input,.field select,.field textarea{width:100%;padding:13px;border:1px solid #d4d8ce;border-radius:9px;background:white;color:var(--ink);outline-color:#819b3e}.field textarea{min-height:90px;resize:vertical}.form-card button{width:100%;margin-top:18px;border:0}.hint{font-size:.75rem;color:#667168;margin:12px 0 0}.fleet{display:grid;grid-template-columns:1fr 1fr;gap:16px}.fleet-card{background:var(--panel);border:1px solid var(--line);padding:25px;border-radius:16px}.fleet-card h3{font:500 1.8rem Oswald;text-transform:uppercase;margin:8px 0}.fleet-card p{color:var(--muted);margin:0}.status{display:inline-block;color:var(--lime);font-size:.7rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+    footer{background:#0b100d;padding:35px 0;margin-top:15px}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot p{font-size:.8rem;color:var(--muted);margin:5px 0 0}.call-float{position:fixed;right:18px;bottom:18px;z-index:5;background:var(--lime);color:var(--ink);padding:13px 18px;border-radius:999px;font-weight:900;box-shadow:0 8px 30px #0008}
+    @media(max-width:780px){.hero{grid-template-columns:1fr;padding-top:45px;min-height:0}.hero-photo{max-width:620px}.hero-photo img{aspect-ratio:16/10;max-height:none}.booking-grid{grid-template-columns:1fr}.trust{grid-template-columns:1fr 1fr}.section{padding:60px 0}}
+    @media(max-width:520px){.wrap{width:calc(100% - 30px)}.top{height:70px}.tag{font-size:.6rem}.hero h1{font-size:4.3rem}.fields,.fleet{grid-template-columns:1fr}.field.full{grid-column:auto}.form-card{padding:20px}.section-head{display:block}.trust{grid-template-columns:1fr 1fr}.foot{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="logo" href="#">DUKE <b>TAXI</b></a>
+    <div class="tag">Need a ride? Better call Duke.</div>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">Your ride, your way</div>
+        <h1>Need a ride?<br><span>Call Duke.</span></h1>
+        <p>Simple, direct ride requests with Duke Taxi. Tell us where you are, where you're going and when you need a ride. We'll get back to confirm.</p>
+        <div class="actions">
+          <a class="btn primary" href="#book">BOOK A RIDE</a>
+          <a class="btn secondary" href="tel:+254742522964">CALL 0742 522 964</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/duke-corolla.jpg" alt="Duke Taxi's white Corolla">
+        <div class="photo-label">Meet the first Duke ride</div>
+      </div>
+    </section>
+
+    <section class="wrap trust" aria-label="Service highlights">
+      <div><strong>Direct booking</strong><span>Speak to the driver, no middleman.</span></div>
+      <div><strong>Clear requests</strong><span>Share your pickup and destination.</span></div>
+      <div><strong>Growing fleet</strong><span>Built to add more cars and drivers.</span></div>
+    </section>
+
+    <section class="section wrap" id="book">
+      <div class="section-head">
+        <div><div class="eyebrow">Let's get you moving</div><h2>Book your ride</h2></div>
+        <p>Send your trip details to Duke on WhatsApp. Your ride is only confirmed after Duke replies.</p>
+      </div>
+      <div class="booking-grid">
+        <aside class="side-note">
+          <h3>Better call Duke.</h3>
+          <p>Need a quick answer? Call or WhatsApp the booking line.</p>
+          <a class="btn" style="background:var(--ink);color:white" href="https://wa.me/254742522964">WHATSAPP DUKE</a>
+          <p class="small">Booking line: 0742 522 964</p>
+        </aside>
+        <form class="form-card" id="bookingForm">
+          <h3>Your trip details</h3>
+          <div class="fields">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="e.g. Alex"></div>
+            <div class="field"><label for="phone">Your phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="07xx xxx xxx"></div>
+            <div class="field full"><label for="pickup">Pickup location</label><input id="pickup" name="pickup" required placeholder="Where should Duke pick you up?"></div>
+            <div class="field full"><label for="destination">Destination</label><input id="destination" name="destination" required placeholder="Where are you going?"></div>
+            <div class="field"><label for="date">Travel date</label><input id="date" name="date" type="date" required></div>
+            <div class="field"><label for="time">Pickup time</label><input id="time" name="time" type="time" required></div>
+            <div class="field"><label for="passengers">Passengers</label><select id="passengers" name="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+            <div class="field"><label for="trip">Trip type</label><select id="trip" name="trip"><option>One way</option><option>Return trip</option><option>By the hour</option></select></div>
+            <div class="field full"><label for="notes">Extra details (optional)</label><textarea id="notes" name="notes" placeholder="Luggage, landmarks, special requests..."></textarea></div>
+          </div>
+          <button class="btn primary" type="submit">SEND BOOKING REQUEST ON WHATSAPP</button>
+          <p class="hint">This sends a request to Duke's WhatsApp. It does not automatically confirm availability or calculate a fare.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section wrap" id="fleet">
+      <div class="section-head"><div><div class="eyebrow">A business built to grow</div><h2>The Duke fleet</h2></div><p>Starting with one car and ready to expand as more vehicles and drivers join the business.</p></div>
+      <div class="fleet">
+        <article class="fleet-card"><span class="status">First vehicle</span><h3>Duke's Corolla</h3><p>White sedan · Initial booking vehicle</p></article>
+        <article class="fleet-card"><span class="status">Future expansion</span><h3>More rides coming</h3><p>Additional cars and verified drivers can be added as the business grows.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap foot"><div><div class="logo">DUKE <b>TAXI</b></div><p>Need a ride? Better call Duke.</p></div><div><a href="tel:+254742522964">0742 522 964</a><p>© <span id="year"></span> Duke Taxi</p></div></div></footer>
+  <a class="call-float" href="tel:+254742522964">CALL DUKE</a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const dateInput = document.getElementById('date');
+    const today = new Date();
+    dateInput.min = new Date(today.getTime() - today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+    document.getElementById('bookingForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const d = new FormData(this);
+      const message = [
+        'DUKE TAXI — NEW RIDE REQUEST',
+        'Name: ' + d.get('name'),
+        'Customer phone: ' + d.get('phone'),
+        'Pickup: ' + d.get('pickup'),
+        'Destination: ' + d.get('destination'),
+        'Date: ' + d.get('date'),
+        'Pickup time: ' + d.get('time'),
+        'Passengers: ' + d.get('passengers'),
+        'Trip type: ' + d.get('trip'),
+        'Extra details: ' + (d.get('notes') || 'None')
+      ].join('\n');
+      window.open('https://wa.me/254742522964?text=' + encodeURIComponent(message), '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
